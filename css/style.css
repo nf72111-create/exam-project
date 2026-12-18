@@ -170,6 +170,35 @@ main {
     grid-row: span 2;
 }
 
+.gallery-main {
+    max-width: none;
+    width: 100%;
+    padding: 0 0 88px;
+}
+
+.gallery-main .gallery-hero {
+    max-width: 760px;
+    padding: 64px 24px 44px;
+}
+
+.gallery-main .gallery-grid {
+    width: 100%;
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.gallery-banner {
+    width: 100%;
+    height: min(72vh, 620px);
+    min-height: 420px;
+    overflow: hidden;
+}
+
+.gallery-banner .photo-button {
+    display: block;
+}
+
 .photo-button {
     position: relative;
     width: 100%;
@@ -302,6 +331,11 @@ main {
 
     .gallery-card--tall {
         grid-row: span 1;
+    }
+
+    .gallery-banner {
+        height: 58vh;
+        min-height: 340px;
     }
 }
 body {
