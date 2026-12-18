@@ -257,6 +257,87 @@ h3 {
     justify-self: end;
 }
 
+.contact-hero {
+    margin-bottom: 28px;
+}
+
+.contact-section {
+    max-width: 820px;
+    margin: 0 auto;
+}
+
+.contact-form {
+    padding: 38px;
+    border: 1px solid rgba(200, 155, 91, 0.28);
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.58);
+    box-shadow: 0 16px 42px rgba(29, 42, 36, 0.1);
+}
+
+.contact-form .form-label {
+    color: var(--ink);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.custom-field {
+    min-height: 50px;
+    border: 1px solid rgba(47, 93, 80, 0.24);
+    border-radius: 3px;
+    background-color: rgba(247, 242, 232, 0.72);
+    color: var(--ink);
+    font-size: 14px;
+}
+
+textarea.custom-field {
+    resize: vertical;
+}
+
+.custom-field:focus {
+    border-color: var(--gold);
+    background-color: #fffdf8;
+    box-shadow: 0 0 0 0.2rem rgba(200, 155, 91, 0.16);
+}
+
+.custom-field::placeholder {
+    color: #929b96;
+}
+
+.custom-checkbox {
+    color: #647168;
+    font-size: 14px;
+}
+
+.custom-checkbox .form-check-input:checked {
+    border-color: var(--green);
+    background-color: var(--green);
+}
+
+.custom-checkbox .form-check-input:focus {
+    border-color: var(--gold);
+    box-shadow: 0 0 0 0.2rem rgba(200, 155, 91, 0.16);
+}
+
+.submit-button {
+    min-width: 180px;
+    min-height: 50px;
+    padding: 12px 28px;
+    border: 1px solid var(--green);
+    border-radius: 3px;
+    background: var(--green);
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    transition: 0.25s ease;
+}
+
+.submit-button:hover {
+    border-color: #24483e;
+    background: #24483e;
+    transform: translateY(-2px);
+}
+
 main {
     max-width: 1180px;
     margin: 0 auto;
@@ -458,6 +539,10 @@ main {
         justify-content: center;
         flex-wrap: wrap;
         gap: 12px 18px;
+    }
+
+    .contact-form {
+        padding: 24px 20px;
     }
 
     main {
