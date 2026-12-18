@@ -1,1 +1,95 @@
-<a href="../index.html">Головна</a>
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерея — Подорож Італією</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="nav" aria-label="Головна навігація">
+            <a class="brand" href="../index.html">Italia</a>
+            <div class="nav-links">
+                <a href="../index.html">Головна</a>
+                <a href="about.html">Про нас</a>
+                <a href="contact.html">Контакти</a>
+                <a href="facts.html">Цікаві факти</a>
+                <a class="active" href="gallery.html" aria-current="page">Галерея</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="gallery-hero">
+            <p class="eyebrow">Фотоподорож</p>
+            <h1>Краси Італії</h1>
+            <p>Від Риму до Венеції — п'ять місць, що залишаються в пам'яті назавжди.</p>
+        </section>
+
+        <section class="gallery-grid" aria-label="Фотогалерея Італії">
+            <figure class="gallery-card gallery-card--wide">
+                <button class="photo-button" type="button" data-full="photo_for_gallery/italy_1.jpg" data-caption="Колізей — вечний символ Рима">
+                    <img src="photo_for_gallery/italy_1.jpg" alt="Колізей у Римі" loading="lazy">
+                    <span class="photo-caption">Рим</span>
+                </button>
+            </figure>
+
+            <figure class="gallery-card gallery-card--tall">
+                <button class="photo-button" type="button" data-full="photo_for_gallery/венеция.jpeg" data-caption="Венеція — місто на воді">
+                    <img src="photo_for_gallery/венеция.jpeg" alt="Великий канал у Венеції" loading="lazy">
+                    <span class="photo-caption">Венеція</span>
+                </button>
+            </figure>
+
+            <figure class="gallery-card">
+                <button class="photo-button" type="button" data-full="photo_for_gallery/articles_9_FJ_.jpg" data-caption="Позитано та мальовничі береги Амальфі">
+                    <img src="photo_for_gallery/articles_9_FJ_.jpg" alt="Берег Амальфі" loading="lazy">
+                    <span class="photo-caption">Амальфі</span>
+                </button>
+            </figure>
+
+            <figure class="gallery-card">
+                <button class="photo-button" type="button" data-full="photo_for_gallery/46_main-v1764717017.webp" data-caption="Італійський прапор над дахами Рима">
+                    <img src="photo_for_gallery/46_main-v1764717017.webp" alt="Італійський прапор у Римі" loading="lazy">
+                    <span class="photo-caption">Італійський дух</span>
+                </button>
+            </figure>
+
+            <figure class="gallery-card gallery-card--wide">
+                <button class="photo-button" type="button" data-full="photo_for_gallery/2bc90c7f1d124edb6b6c62599a4b2ec2.webp" data-caption="Озеро Комо та альпійські краєвиди">
+                    <img src="photo_for_gallery/2bc90c7f1d124edb6b6c62599a4b2ec2.webp" alt="Озеро Комо серед італійських гор" loading="lazy">
+                    <span class="photo-caption">Озеро Комо</span>
+                </button>
+            </figure>
+        </section>
+    </main>
+
+    <dialog class="lightbox" aria-label="Перегляд фотографії">
+        <button class="lightbox-close" type="button" aria-label="Закрити">×</button>
+        <img class="lightbox-image" src="" alt="">
+        <p class="lightbox-caption"></p>
+    </dialog>
+
+    <script>
+        const lightbox = document.querySelector(".lightbox");
+        const lightboxImage = document.querySelector(".lightbox-image");
+        const lightboxCaption = document.querySelector(".lightbox-caption");
+
+        document.querySelectorAll(".photo-button").forEach((button) => {
+            button.addEventListener("click", () => {
+                const image = button.querySelector("img");
+                lightboxImage.src = button.dataset.full;
+                lightboxImage.alt = image.alt;
+                lightboxCaption.textContent = button.dataset.caption;
+                lightbox.showModal();
+            });
+        });
+
+        document.querySelector(".lightbox-close").addEventListener("click", () => lightbox.close());
+        lightbox.addEventListener("click", (event) => {
+            if (event.target === lightbox) lightbox.close();
+        });
+    </script>
+</body>
+</html>
