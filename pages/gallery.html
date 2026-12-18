@@ -20,7 +20,14 @@
         </nav>
     </header>
 
-    <main>
+    <main class="gallery-main">
+        <section class="gallery-banner" aria-label="Головна фотографія Італії">
+            <button class="photo-button" type="button" data-full="photo_for_gallery/italy_1.jpg" data-caption="Колізей — вечний символ Рима">
+                <img src="photo_for_gallery/italy_1.jpg" alt="Колізей у Римі">
+                <span class="photo-caption">Рим</span>
+            </button>
+        </section>
+
         <section class="gallery-hero">
             <p class="eyebrow">Фотоподорож</p>
             <h1>Краси Італії</h1>
@@ -28,13 +35,6 @@
         </section>
 
         <section class="gallery-grid" aria-label="Фотогалерея Італії">
-            <figure class="gallery-card gallery-card--wide">
-                <button class="photo-button" type="button" data-full="photo_for_gallery/italy_1.jpg" data-caption="Колізей — вечний символ Рима">
-                    <img src="photo_for_gallery/italy_1.jpg" alt="Колізей у Римі" loading="lazy">
-                    <span class="photo-caption">Рим</span>
-                </button>
-            </figure>
-
             <figure class="gallery-card gallery-card--tall">
                 <button class="photo-button" type="button" data-full="photo_for_gallery/венеция.jpeg" data-caption="Венеція — місто на воді">
                     <img src="photo_for_gallery/венеция.jpeg" alt="Великий канал у Венеції" loading="lazy">
