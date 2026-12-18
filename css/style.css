@@ -1,0 +1,153 @@
+:root {
+    --italy-green: #087b43;
+    --italy-green-dark: #075b35;
+    --italy-red: #c9373f;
+    --italy-cream: #fbf8f0;
+    --italy-ink: #26332c;
+}
+
+body {
+    min-height: 100vh;
+    background: var(--italy-cream);
+    color: var(--italy-ink);
+}
+
+
+
+.flag-mark {
+    display: inline-flex;
+    width: 27px;
+    height: 19px;
+    overflow: hidden;
+    border-radius: 3px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+}
+
+.flag-mark span {
+    flex: 1;
+}
+
+.flag-mark span:first-child {
+    background: #009246;
+}
+
+.flag-mark span:nth-child(2) {
+    background: #fff;
+}
+
+.flag-mark span:last-child {
+    background: #ce2b37;
+}
+
+.site-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 0.35rem;
+}
+
+.site-links a {
+    border-radius: 999px;
+    color: #fff;
+    font-weight: 500;
+    padding: 0.55rem 0.85rem;
+    text-decoration: none;
+    transition: background-color 160ms ease, color 160ms ease;
+}
+
+.site-links a:hover,
+.site-links a:focus-visible {
+    background: rgba(255, 255, 255, 0.15);
+    color: #f2dfb4;
+}
+
+.site-links a[aria-current="page"] {
+    background: #fff;
+    color: var(--italy-green-dark);
+}
+
+h1,
+h2,
+h3 {
+    color: var(--italy-green-dark);
+}
+
+.gallery-card {
+    overflow: hidden;
+    border: 1px solid rgba(8, 123, 67, 0.13);
+}
+
+.gallery-card img {
+    height: 220px;
+    object-fit: cover;
+}
+
+.country-table-wrap {
+    overflow: hidden;
+    border: 1px solid #dce8df;
+    border-radius: 1rem;
+    background: #fff;
+}
+
+.country-table {
+    --bs-table-bg: #fff;
+    --bs-table-color: var(--italy-ink);
+    --bs-table-striped-bg: #f1f7f2;
+    --bs-table-striped-color: var(--italy-ink);
+    --bs-table-hover-bg: #e6f1e8;
+    --bs-table-hover-color: var(--italy-ink);
+    --bs-table-border-color: #e3ebe5;
+    margin-bottom: 0;
+}
+
+.country-table caption {
+    padding: 1rem 1.25rem;
+    color: #64746a;
+    font-size: 0.95rem;
+}
+
+.country-table thead th {
+    padding: 1rem 1.25rem;
+    border-bottom: 0;
+    background: var(--italy-green-dark);
+    color: #fff;
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+}
+
+.country-table tbody th,
+.country-table tbody td {
+    padding: 0.95rem 1.25rem;
+}
+
+.country-table tbody th {
+    width: 42%;
+    color: var(--italy-green-dark);
+    font-weight: 600;
+}
+
+@media (max-width: 640px) {
+    .site-nav {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .site-links {
+        justify-content: flex-start;
+        gap: 0.15rem;
+        margin-left: -0.75rem;
+    }
+
+    .site-links a {
+        padding: 0.45rem 0.7rem;
+    }
+
+    .country-table thead th,
+    .country-table tbody th,
+    .country-table tbody td {
+        padding: 0.75rem;
+    }
+}
