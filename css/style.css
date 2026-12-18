@@ -1,3 +1,4 @@
+ 
 :root {
     --italy-green: #087b43;
     --italy-green-dark: #075b35;
@@ -10,9 +11,9 @@ body {
     min-height: 100vh;
     background: var(--italy-cream);
     color: var(--italy-ink);
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
 }
-
-
 
 .flag-mark {
     display: inline-flex;
@@ -149,5 +150,147 @@ h3 {
     .country-table tbody th,
     .country-table tbody td {
         padding: 0.75rem;
+    }
+}
+
+body > header:not(.site-header) {
+    position: absolute;
+    z-index: 10;
+    width: 100%;
+}
+
+.navbar {
+    min-height: 82px;
+}
+
+.navbar-brand {
+    font-size: 1.7rem;
+    letter-spacing: 2px;
+}
+
+.navbar-nav {
+    gap: 8px;
+}
+
+.nav-link {
+    color: #fff !important;
+    font-weight: 600;
+}
+
+.nav-link.active,
+.nav-link:hover {
+    color: #ffd7a1 !important;
+}
+
+.hero {
+    position: relative;
+    min-height: 620px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    color: #fff;
+    background:
+        url("https://images.unsplash.com/photo-1531572753322-ad063cecc140?auto=format&fit=crop&w=1800&q=85")
+        center 42% / cover no-repeat;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(20, 37, 32, 0.82) 0%, rgba(20, 37, 32, 0.35) 65%, rgba(20, 37, 32, 0.15) 100%);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    padding-top: 70px;
+}
+
+.hero-kicker {
+    margin-bottom: 14px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    max-width: 800px;
+    margin-bottom: 20px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(3.2rem, 8vw, 6.8rem);
+    line-height: 0.95;
+}
+
+.hero-intro {
+    max-width: 620px;
+    margin-bottom: 28px;
+    font-size: 1.1rem;
+    line-height: 1.7;
+}
+
+.hero-button {
+    min-width: 165px;
+    padding: 12px 24px;
+    border: 0;
+    border-radius: 0;
+    color: #26382f;
+    font-weight: 700;
+}
+
+.facts-section {
+    position: relative;
+    z-index: 2;
+    margin-top: -54px;
+    padding-bottom: 50px;
+}
+
+.fact-card {
+    min-height: 190px;
+    padding: 28px;
+    border: 1px solid rgba(38, 56, 47, 0.12);
+    border-radius: 4px;
+    background: #fff;
+    box-shadow: 0 12px 35px rgba(49, 58, 49, 0.12);
+}
+
+.fact-number {
+    display: block;
+    margin-bottom: 16px;
+    color: #b78556;
+    font-size: 0.85rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.fact-card h2 {
+    margin-bottom: 10px;
+    color: #26382f;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.45rem;
+}
+
+.fact-card p {
+    margin: 0;
+    color: #62685f;
+    line-height: 1.6;
+}
+
+@media (max-width: 991.98px) {
+    body > header:not(.site-header) {
+        background: rgba(20, 37, 32, 0.92);
+    }
+
+    .navbar-collapse {
+        padding-bottom: 12px;
+    }
+
+    .hero {
+        min-height: 620px;
+    }
+
+    .facts-section {
+        margin-top: 0;
+        padding-top: 30px;
     }
 }
